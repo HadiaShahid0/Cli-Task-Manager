@@ -1,10 +1,10 @@
 # PROJECT TITLE
 
-E-commerce
+Task management
 
 ## PROJECT PURPOSE
 
-The E-commerce application is a full-stack online shopping platform designed to allow users to browse products, manage their shopping cart, and place orders efficiently. The project demonstrates the implementation of a modern e-commerce system using the MERN stack.
+This is designed to help users to create, organize, update,and manage their daily task efficiently
 
 ### Project is built on:
 
@@ -13,25 +13,18 @@ The E-commerce application is a full-stack online shopping platform designed to 
 3. React.js – Frontend user interface
 4. Node.js – Server-side development
 
-The main goal of this project is to practice full-stack development concepts by building a complete and functional online shopping application.
+The main goal of this project is to practice full-stack development concepts.
 
 ---
 
 # PLANNED FEATURES
 
 1. User registration and login
-2. Browse and search products
-3. View product details
-4. Add products to cart
-5. Update cart quantity
-6. Remove products from cart
-7. Wishlist/Favorite products
-8. Product category and price filtering
-9. Secure checkout process
-10. Order placement and order history
-11. Admin product management (Add, Update, Delete Products)
-12. Inventory management
-
+2. Search and filter items
+3. Create new task
+4. update task
+5. View all task
+6. Mark as complete
 ---
 
 # INSTALLATION INSTRUCTIONS
@@ -52,14 +45,6 @@ The main goal of this project is to practice full-stack development concepts by 
 
 ---
 
-## 2. Install project dependencies
-
-### Frontend
-
-
-cd client
-npm install
-
 
 ### Backend
 
@@ -68,75 +53,63 @@ cd server
 npm install
 
 
----
-
-## 3. Set up Environment Variables
-
-Create a .env file inside the server folder.
-
-Example:
-
-env
-PORT=5000
-MONGO_URI=Your_MongoDB_Connection_String
-
----
-
 ## 4. Start the application
 
 ### Start Backend
 
-
 cd server
-npm run dev
-
-
-### Start Frontend
-
-
-cd client
-npm run dev
-
+open the terminal
+For adding task:
+  node src/index.js command title
+for help:
+  node src/index.js
+  node src/index.js help
+for list:
+  node src/index.js list
 
 ---
 
 # USAGE INSTRUCTIONS
 
 1. Open the application.
-2. Register a new account.
-3. Log in to your account.
-4. Browse available products.
-5. Search or filter products by category or price.
-6. View product details.
-7. Add products to the shopping cart.
-8. Update or remove items from the cart.
-9. Proceed to checkout and place an order.
-10. View previous orders from the user profile.
-
+2. create a task
+4. take help
+5. Show all Task
 ---
 
 # FOLDER STRUCTURE
 
 
-|_ client
-|____node_modules
-|____public
-|____src
-|______assets
-|________Images
-|________Style
-|______Components
-|______Hooks
-|______Pages
-|______Services
-|______App.jsx
-|_server
-|____Config
-|____Controllers
-|____Middleware
-|____Models
-|____Routes
-|____server.js
+CLI_Task-Manager/
+│
+├── client
+│   ├── node_modules
+│   ├── public
+│   ├── src
+│   │   ├── assets
+│   │   │   ├── Images
+│   │   │   └── Styles
+│   │   ├── Components
+│   │   ├── Hooks
+│   │   ├── Pages
+│   │   ├── Services
+│   │   └── App.jsx
+│
+├── server
+│   ├── Commands
+|   |────AddCommand.js
+|   |────HelpCommand.js
+|   |────ListCommand.js
+│   ├── Data
+|   |────Task.json
+│   ├── Services
+|   |────TaskServices.js
+│   ├── src
+|   |────index.js
+│   ├── Tests
+│   └── utils
+|   |────Validation.js
+
 
 ---
 
@@ -151,17 +124,18 @@ Development Stage
 * Frontend and backend folders created
 * Basic configuration files added
 * Development environment configured
+* Add task, help and show all task
 
+### Current limitations
+
+Task data is currently stored in memory, lost when the application exits. Json file persistence will be added next.
 ### Upcoming Work
 
 * Database connection
-* Product CRUD operations
-* Shopping cart functionality
-* Order management system
-* Admin dashboard
-* Frontend UI development
-* Deployment
-
+* Task CRUD operations
+* Authentication System
+* Frontend UI Developement
+* Backend API Developement
 ---
 
 # AUTHOR
