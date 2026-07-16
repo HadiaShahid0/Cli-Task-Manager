@@ -1,15 +1,17 @@
 {
-  "name": "server",
+  "name": "src",
   "version": "1.0.0",
-  "description": "",
+  "description": "This is designed to help users to create, organize, update,and manage their daily task efficiently",
   "main": "index.js",
   "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "dependencies": {
     "express": "^5.2.1"
   }
