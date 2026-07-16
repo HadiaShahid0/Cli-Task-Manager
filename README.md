@@ -118,29 +118,25 @@ npm run dev
 # FOLDER STRUCTURE
 
 
-E-commerce/
-│
-├── client
-│   ├── node_modules
-│   ├── public
-│   ├── src
-│   │   ├── assets
-│   │   │   ├── Images
-│   │   │   └── Styles
-│   │   ├── Components
-│   │   ├── Hooks
-│   │   ├── Pages
-│   │   ├── Services
-│   │   └── App.jsx
-│
-├── server
-│   ├── Config
-│   ├── Controllers
-│   ├── Middleware
-│   ├── Models
-│   ├── Routes
-│   └── server.js
-
+|_ client
+|____node_modules
+|____public
+|____src
+|______assets
+|________Images
+|________Style
+|______Components
+|______Hooks
+|______Pages
+|______Services
+|______App.jsx
+|_server
+|____Config
+|____Controllers
+|____Middleware
+|____Models
+|____Routes
+|____server.js
 
 ---
 
